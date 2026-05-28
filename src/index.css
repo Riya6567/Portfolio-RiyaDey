@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+html{
+  scroll-behavior: smooth;
+}
+
+body{
+  background: #020617;
+  color: white;
+  font-family: 'Inter',sans-serif;
+}
+
+h1,h2,h3,h4,h5 {
+  font-family: 'Poppins', sans-serif;
+}
+
+.glass {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.1);
+}
