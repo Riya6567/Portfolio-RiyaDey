@@ -1,6 +1,6 @@
-import calculator from "../assets/calculator.png"
-import carprice from "../assets/carprice.png"
-import food from "../assets/food-delivery-web.png"
+import calculator from "../assets/projectPreview/calculator.png"
+import carprice from "../assets/projectPreview/carprice.png"
+import food from "../assets/projectPreview/food-delivery-web.png"
 
 const projects = [
   {
